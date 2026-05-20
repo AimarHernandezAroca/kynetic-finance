@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\aimar\OneDrive\Documentos\NetBeansProjects\Kynetic Finance\dist\KyneticFinance.jar</jar>
+  <outfile>C:\Users\aimar\OneDrive\Documentos\NetBeansProjects\Kynetic Finance\dist\KyneticFinance.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>C:\Users\aimar\OneDrive\Documentos\NetBeansProjects\Kynetic Finance\logo.ico</icon>
+  <classPath>
+    <mainClass>vista.VentanaPrincipal</mainClass>
+    <cp>lib/openpdf-1.3.30.jar</cp>
+  </classPath>
+  <jre>
+    <path>jre</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion>1.8.0</minVersion>
+    <maxVersion></maxVersion>
+    <initialHeapSize>64</initialHeapSize>
+    <maxHeapSize>512</maxHeapSize>
+  </jre>
+</launch4jConfig>

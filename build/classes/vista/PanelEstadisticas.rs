@@ -1,0 +1,3 @@
+vista.GraficoBarras
+vista.GraficoCircular
+vista.PanelEstadisticas
